@@ -32,6 +32,7 @@ const UI_STRINGS = {
     statusCompleted: "Completado",
     statusInProgress: "En progreso",
     pendingInstitution: "[PENDIENTE] Institución",
+    viewCredential: "Ver credencial",
     projectPrivate: "Proyecto para cliente",
     projectRepo: "Repositorio",
     projectDemo: "Demo",
@@ -72,6 +73,7 @@ const UI_STRINGS = {
     statusCompleted: "Completed",
     statusInProgress: "In progress",
     pendingInstitution: "[PENDING] Institution",
+    viewCredential: "View credential",
     projectPrivate: "Client project",
     projectRepo: "Repository",
     projectDemo: "Demo",
@@ -259,21 +261,50 @@ function renderEducation() {
       const period = resolveLocalized(edu.period?.display);
       const statusKey = edu.status === "in_progress" ? "statusInProgress" : "statusCompleted";
       const statusClass = edu.status === "in_progress" ? "in_progress" : "completed";
+      const credential = edu.credential;
+      const credentialLabel = resolveLocalized(credential?.label) || t("viewCredential");
+
+      const credentialHtml = credential?.url
+        ? `<a class="education-item__credential" href="${escapeHtml(credential.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(credentialLabel)}</a>`
+        : "";
+
+      const badgeHtml =
+        credential?.badgeId && credential?.host
+          ? `<div class="education-item__badge" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="${escapeHtml(credential.badgeId)}" data-share-badge-host="${escapeHtml(credential.host)}"></div>`
+          : "";
 
       return `
-        <article class="education-item reveal" style="transition-delay: ${index * 0.08}s">
-          <div>
-            <h3 class="education-item__degree">${escapeHtml(resolveLocalized(edu.degree))}</h3>
-            <p class="education-item__institution">${escapeHtml(institution)}</p>
-          </div>
-          <div class="education-item__meta">
-            ${period ? `<time class="education-item__period">${escapeHtml(period)}</time>` : ""}
-            <span class="education-item__status education-item__status--${statusClass}">${escapeHtml(t(statusKey))}</span>
+        <article class="education-item${badgeHtml ? " education-item--with-badge" : ""} reveal" style="transition-delay: ${index * 0.08}s">
+          ${badgeHtml}
+          <div class="education-item__body">
+            <div>
+              <h3 class="education-item__degree">${escapeHtml(resolveLocalized(edu.degree))}</h3>
+              <p class="education-item__institution">${escapeHtml(institution)}</p>
+              ${credentialHtml}
+            </div>
+            <div class="education-item__meta">
+              ${period ? `<time class="education-item__period">${escapeHtml(period)}</time>` : ""}
+              <span class="education-item__status education-item__status--${statusClass}">${escapeHtml(t(statusKey))}</span>
+            </div>
           </div>
         </article>
       `;
     })
     .join("");
+
+  loadCredlyEmbed();
+}
+
+function loadCredlyEmbed() {
+  if (!document.querySelector("[data-share-badge-id]")) return;
+
+  const existing = document.querySelector('script[src*="cdn.credly.com/assets/utilities/embed.js"]');
+  if (existing) existing.remove();
+
+  const script = document.createElement("script");
+  script.src = "https://cdn.credly.com/assets/utilities/embed.js";
+  script.async = true;
+  document.body.appendChild(script);
 }
 
 function renderContact() {

@@ -1019,7 +1019,7 @@ button {
 .education-list {
   display: grid;
   gap: 1rem;
-  max-width: 40rem;
+  max-width: 48rem;
 }
 
 .education-item {
@@ -1040,6 +1040,33 @@ button {
   transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition), background var(--transition);
 }
 
+.education-item--with-badge {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1.25rem 1.5rem;
+}
+
+.education-item__body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  min-width: 0;
+  width: 100%;
+}
+
+.education-item__badge {
+  flex-shrink: 0;
+  line-height: 0;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.28));
+}
+
+.education-item__badge iframe {
+  max-width: 100%;
+}
+
 .education-item:hover {
   border-color: var(--glass-border-hover);
   background: var(--glass-bg-hover);
@@ -1058,6 +1085,19 @@ button {
   margin: 0;
   font-size: 0.95rem;
   color: var(--color-muted);
+}
+
+.education-item__credential {
+  display: inline-block;
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  transition: color var(--transition);
+}
+
+.education-item__credential:hover {
+  color: var(--color-highlight);
 }
 
 .education-item__meta {
@@ -1336,9 +1376,19 @@ button {
     margin-top: 0.25rem;
   }
 
-  .education-item {
+  .education-item,
+  .education-item__body {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .education-item--with-badge {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .education-item__badge {
+    order: -1;
   }
 
   .education-item__meta {

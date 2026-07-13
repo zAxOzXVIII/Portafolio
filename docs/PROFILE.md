@@ -52,8 +52,9 @@
 
 ## Educación
 
-- Ingeniero en Informática
-- Curso en Ciberseguridad *(en progreso)*
+- Ingeniero en Informática — UPT Agroindustrial del Estado Táchira (2020–2025)
+- Junior Cybersecurity Analyst Career Path — Cisco Networking Academy *(completado)*
+  - Credly: https://www.credly.com/badges/2797b994-8e46-4a89-850c-a9bc356514d9
 
 ## Diseño
 

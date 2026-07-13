@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastUpdated": "2026-06-25",
+    "lastUpdated": "2026-07-13",
     "languages": ["es", "en"],
     "defaultLanguage": "es"
   },
@@ -220,13 +220,22 @@
     },
     {
       "degree": {
-        "es": "Curso en Ciberseguridad",
-        "en": "Cybersecurity course"
+        "es": "Junior Cybersecurity Analyst Career Path",
+        "en": "Junior Cybersecurity Analyst Career Path"
       },
-      "institution": "CISCO Networking Academy",
-      "status": "in_progress",
+      "institution": "Cisco Networking Academy",
+      "status": "completed",
       "period": {
-        "display": { "es": "2025 — Presente", "en": "2025 — Present" }
+        "display": { "es": "2025", "en": "2025" }
+      },
+      "credential": {
+        "url": "https://www.credly.com/badges/2797b994-8e46-4a89-850c-a9bc356514d9",
+        "badgeId": "2797b994-8e46-4a89-850c-a9bc356514d9",
+        "host": "https://www.credly.com",
+        "label": {
+          "es": "Ver credencial en Credly",
+          "en": "View credential on Credly"
+        }
       }
     }
   ],

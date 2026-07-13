@@ -26,7 +26,7 @@ Sitio estático ligero pensado para GitHub Pages: una sola página con secciones
 - **Habilidades** — PHP/Laravel, JS/React, Python/Django, bases de datos, Docker, etc.
 - **Experiencia** — internet4E, freelance
 - **Proyectos** — Bingo (inventarios), App Harinas (universitario), licencias automotrices, comandas…
-- **Educación** — Ingeniería en Informática, ciberseguridad (en progreso)
+- **Educación** — Ingeniería en Informática, Junior Cybersecurity Analyst Career Path (Cisco)
 - **Contacto** — GitHub, LinkedIn, WhatsApp
 - **CV** — Descarga en PDF
 

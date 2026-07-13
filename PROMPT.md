@@ -19,7 +19,7 @@ Secciones obligatorias:
 2. Habilidades — agrupadas por categoría (Backend, Frontend, DB, DevOps)
 3. Experiencia — internet4E (sep 2025–actualidad), freelance (2022–actualidad)
 4. Proyectos — tarjetas con descripción y tecnologías
-5. Educación — Ingeniero en Informática + Ciberseguridad (en progreso)
+5. Educación — Ingeniero en Informática + Junior Cybersecurity Analyst Career Path (Cisco, completado, badge Credly)
 6. Contacto — enlaces a GitHub, LinkedIn y WhatsApp
 
 Fuente de datos: data/portfolio.json
