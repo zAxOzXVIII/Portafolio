@@ -33,8 +33,11 @@
 
 ## Experiencia
 
+### Vensat — Desarrollador
+**2026 — Actualidad**
+
 ### internet4E — Desarrollador
-**Sep 2025 — Actualidad**
+**Sep 2025 — 2026**
 
 ### Desarrollador freelance
 **2022 — Actualidad**

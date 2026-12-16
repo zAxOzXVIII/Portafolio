@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastUpdated": "2026-07-13",
+    "lastUpdated": "2026-12-16",
     "languages": ["es", "en"],
     "defaultLanguage": "es"
   },
@@ -68,6 +68,30 @@
   ],
   "experience": [
     {
+      "company": "Vensat",
+      "role": {
+        "es": "Desarrollador",
+        "en": "Developer"
+      },
+      "period": {
+        "start": "2026",
+        "end": null,
+        "display": {
+          "es": "2026 — Actualidad",
+          "en": "2026 — Present"
+        }
+      },
+      "current": true,
+      "highlights": {
+        "es": [
+          "Desarrollo de soluciones web y backend para la empresa"
+        ],
+        "en": [
+          "Web and backend solution development for the company"
+        ]
+      }
+    },
+    {
       "company": "internet4E",
       "role": {
         "es": "Desarrollador",
@@ -75,13 +99,13 @@
       },
       "period": {
         "start": "2025-09-08",
-        "end": null,
+        "end": "2026",
         "display": {
-          "es": "Sep 2025 — Actualidad",
-          "en": "Sep 2025 — Present"
+          "es": "Sep 2025 — 2026",
+          "en": "Sep 2025 — 2026"
         }
       },
-      "current": true,
+      "current": false,
       "highlights": {
         "es": [
           "Desarrollo de soluciones web y backend para la empresa"

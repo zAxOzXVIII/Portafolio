@@ -17,7 +17,7 @@ Estilo: tema oscuro, moderno, minimalista. Colores negro, blanco mate y acentos 
 Secciones obligatorias:
 1. Hero — foto de perfil, nombre, título, frase y CTAs (CV, contacto, GitHub)
 2. Habilidades — agrupadas por categoría (Backend, Frontend, DB, DevOps)
-3. Experiencia — internet4E (sep 2025–actualidad), freelance (2022–actualidad)
+3. Experiencia — Vensat (2026–actualidad), internet4E (sep 2025–2026), freelance (2022–actualidad)
 4. Proyectos — tarjetas con descripción y tecnologías
 5. Educación — Ingeniero en Informática + Junior Cybersecurity Analyst Career Path (Cisco, completado, badge Credly)
 6. Contacto — enlaces a GitHub, LinkedIn y WhatsApp
