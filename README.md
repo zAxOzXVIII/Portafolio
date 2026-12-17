@@ -50,6 +50,8 @@ Portafolio/
 │   └── portfolio.json  # Contenido bilingüe
 ├── docs/
 │   └── PROFILE.md      # Referencia del perfil
+├── scripts/
+│   └── generate_cv_pdf.py  # Genera el CV en PDF desde el Word
 ├── PROMPT.md           # Prompts para IA
 └── README.md
 ```
@@ -142,6 +144,26 @@ Ctrl + C
 | Estilos y colores | `css/style.css` |
 | SEO (título, meta tags) | `index.html` |
 | Referencia interna del perfil | `docs/PROFILE.md` |
+
+---
+
+## Generar el CV en PDF
+
+El PDF descargable (`assets/cv/Marden_Barrera_CV.pdf`) se genera desde el documento Word
+`d:\Documentos\Word\Marden B. curriculum.docx`:
+
+```powershell
+python scripts/generate_cv_pdf.py
+```
+
+- **Requisitos:** Python 3, `python-docx`, `fpdf2` y las fuentes Arial de Windows.
+- **Opcional:** `python scripts/generate_cv_pdf.py --source "otro.docx" --output "otro.pdf"`.
+- **Diseño automático:** el script detecta el encabezado (nombre + contacto), las secciones
+  (`Título 1` / `Heading 1`), las entradas (`Título 2` / `Heading 2`), las líneas de fecha
+  (mayúsculas con año) y las viñetas (numeración de Word). Aplica siempre la misma
+  tipografía, márgenes, reglas y espaciado, controla los saltos de página para no dejar
+  títulos huérfanos y numera el pie como «Página X de Y». Basta editar el Word y volver a
+  ejecutar el script.
 
 ---
 
