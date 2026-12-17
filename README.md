@@ -1,6 +1,6 @@
 # Portafolio — Marden Adrian Barrera Rosales
 
-Landing page profesional bilingüe (ES/EN) para mostrar habilidades, experiencia y proyectos como **Ingeniero en Informática** con enfoque en desarrollo backend y conocimientos en frontend.
+Landing page profesional bilingüe (ES/EN) para mostrar habilidades, experiencia y proyectos como **Ingeniero en Informática | Desarrollador Full Stack, Datos & Ciberseguridad**.
 
 **Sitio en vivo:** [zAxOzXVIII.github.io/Portafolio](https://zAxOzXVIII.github.io/Portafolio) *(pendiente de despliegue)*
 
@@ -23,10 +23,10 @@ Sitio estático ligero pensado para GitHub Pages: una sola página con secciones
 ## Secciones
 
 - **Hero** — Presentación con foto y frase profesional
-- **Habilidades** — PHP/Laravel, JS/React, Python/Django, bases de datos, Docker, etc.
-- **Experiencia** — Vensat, internet4E, freelance
-- **Proyectos** — Bingo (inventarios), App Harinas (universitario), licencias automotrices, comandas…
-- **Educación** — Ingeniería en Informática, Junior Cybersecurity Analyst Career Path (Cisco)
+- **Habilidades** — Python, JavaScript, PHP, C++, React Native, Expo Go, Tailwind CSS, Bootstrap, MongoDB, Docker, análisis de datos, ciberinteligencia…
+- **Experiencia** — Vensat, Internet4E, freelance, CEI San José
+- **Proyectos** — Bingo (inventarios), App Harinas (universitario), pólizas de vehículos, comandas…
+- **Educación** — Ingeniería en Informática (UPTAIET), Fundamentos de Ciberseguridad (Cisco), Junior Cybersecurity Analyst Career Path (Cisco, badge Credly), Introducción al Desarrollo Web (Alicante/Google)
 - **Contacto** — GitHub, LinkedIn, WhatsApp
 - **CV** — Descarga en PDF
 

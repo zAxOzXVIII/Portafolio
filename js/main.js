@@ -176,7 +176,7 @@ function renderSkills() {
         <h3 class="skill-card__title">${escapeHtml(resolveLocalized(skill.category))}</h3>
         <ul class="skill-card__list">
           ${skill.items
-            .map((item) => `<li><span class="skill-tag">${escapeHtml(item)}</span></li>`)
+            .map((item) => `<li><span class="skill-tag">${escapeHtml(resolveLocalized(item))}</span></li>`)
             .join("")}
         </ul>
       </article>

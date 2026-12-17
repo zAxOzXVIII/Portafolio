@@ -1,26 +1,26 @@
 {
   "meta": {
-    "version": "1.0.0",
-    "lastUpdated": "2026-12-16",
+    "version": "1.1.0",
+    "lastUpdated": "2026-12-17",
     "languages": ["es", "en"],
     "defaultLanguage": "es"
   },
   "personal": {
-    "name": "Marden Barrera",
+    "name": "Marden Adrian Barrera Rosales",
     "title": {
-      "es": "Ingeniero en Informática (Desarrollador backend con conocimientos en frontend)",
-      "en": "Computer Engineer (Backend developer with frontend knowledge)"
+      "es": "Ingeniero en Informática | Desarrollador Full Stack, Datos & Ciberseguridad",
+      "en": "Computer Engineer | Full Stack, Data & Cybersecurity Developer"
     },
     "tagline": {
-      "es": "Desarrollador con enfoque en backend, actitud didáctica y compromiso constante con aprender y mejorar.",
-      "en": "Developer focused on backend, with a didactic approach and a constant commitment to learning and improving."
+      "es": "Ingeniero en Informática con experiencia en desarrollo web y backend, análisis de bases de datos, optimización algorítmica y proyectos de ciberinteligencia. Especializado en soluciones a medida (e-commerce, gestión de pólizas vehiculares) con Python, JavaScript, PHP, React Native y Docker.",
+      "en": "Computer Engineer with experience in web and backend development, database analysis, algorithmic optimization and cyberintelligence projects. Specialized in custom solutions (e-commerce, vehicle policy management) with Python, JavaScript, PHP, React Native and Docker."
     },
     "location": {
       "city": "San Cristóbal",
       "country": "Venezuela",
       "display": {
-        "es": "Venezuela — San Cristóbal",
-        "en": "Venezuela — San Cristóbal"
+        "es": "San Cristóbal, Táchira, Venezuela",
+        "en": "San Cristóbal, Táchira, Venezuela"
       }
     },
     "photo": "assets/images/profile.png"
@@ -46,32 +46,39 @@
   },
   "skills": [
     {
-      "category": { "es": "Backend", "en": "Backend" },
-      "items": ["PHP", "Laravel", "Node.js", "Python", "Django"]
+      "category": { "es": "Backend y lenguajes", "en": "Backend & languages" },
+      "items": ["Python", "PHP", "JavaScript", "C++"]
     },
     {
-      "category": { "es": "Frontend", "en": "Frontend" },
-      "items": ["JavaScript", "TypeScript", "React", "CSS", "Bootstrap", "Tailwind"]
+      "category": { "es": "Frontend y móvil", "en": "Frontend & mobile" },
+      "items": ["React Native", "Expo Go", "Tailwind CSS", "Bootstrap"]
     },
     {
-      "category": { "es": "Desktop", "en": "Desktop" },
-      "items": ["Tkinter"]
+      "category": { "es": "Datos y algoritmia", "en": "Data & algorithms" },
+      "items": [
+        "MongoDB",
+        { "es": "Análisis de bases de datos", "en": "Database analysis" },
+        { "es": "Optimización algorítmica", "en": "Algorithmic optimization" }
+      ]
     },
     {
-      "category": { "es": "Bases de datos", "en": "Databases" },
-      "items": ["MySQL", "PostgreSQL", "MongoDB"]
+      "category": { "es": "Ciberseguridad", "en": "Cybersecurity" },
+      "items": [
+        { "es": "Ciberinteligencia", "en": "Cyberintelligence" },
+        { "es": "Ciberseguridad y redes básicas", "en": "Cybersecurity & basic networking" }
+      ]
     },
     {
-      "category": { "es": "DevOps y herramientas", "en": "DevOps & tools" },
-      "items": ["Git", "GitLab", "Docker", "n8n", "Node-RED"]
+      "category": { "es": "Herramientas y DevOps", "en": "Tools & DevOps" },
+      "items": ["Docker", { "es": "Herramientas de IA", "en": "AI tools" }]
     }
   ],
   "experience": [
     {
       "company": "Vensat",
       "role": {
-        "es": "Desarrollador",
-        "en": "Developer"
+        "es": "Programador Web, Backend y Analista de Datos",
+        "en": "Web & Backend Developer, Data Analyst"
       },
       "period": {
         "start": "2026",
@@ -84,18 +91,22 @@
       "current": true,
       "highlights": {
         "es": [
-          "Desarrollo de soluciones web y backend para la empresa"
+          "Desarrollo web y backend para la empresa",
+          "Análisis y optimización de bases de datos",
+          "Revisión y optimización de la lógica algorítmica"
         ],
         "en": [
-          "Web and backend solution development for the company"
+          "Web and backend development for the company",
+          "Database analysis and optimization",
+          "Review and optimization of algorithmic logic"
         ]
       }
     },
     {
-      "company": "internet4E",
+      "company": "Internet4E",
       "role": {
-        "es": "Desarrollador",
-        "en": "Developer"
+        "es": "Programador & Especialista en Ciberinteligencia",
+        "en": "Developer & Cyberintelligence Specialist"
       },
       "period": {
         "start": "2025-09-08",
@@ -108,18 +119,22 @@
       "current": false,
       "highlights": {
         "es": [
-          "Desarrollo de soluciones web y backend para la empresa"
+          "Proyectos de ciberinteligencia",
+          "Gestión de ciberseguridad",
+          "Desarrollo de aplicaciones de seguridad"
         ],
         "en": [
-          "Web and backend solution development for the company"
+          "Cyberintelligence projects",
+          "Cybersecurity management",
+          "Security application development"
         ]
       }
     },
     {
       "company": "Freelance",
       "role": {
-        "es": "Desarrollador freelance",
-        "en": "Freelance developer"
+        "es": "Desarrollador Full Stack Freelance",
+        "en": "Freelance Full Stack Developer"
       },
       "period": {
         "start": "2022-01-01",
@@ -132,10 +147,38 @@
       "current": true,
       "highlights": {
         "es": [
-          "Desarrollo de un sistema de gestión de licencias automotrices con gestor de permisos y verificaciones para EE.UU."
+          "Desarrollo a medida de una plataforma de pólizas de vehículos",
+          "Solución e-commerce personalizada",
+          "Desarrollo de sitios web completos"
         ],
         "en": [
-          "Developed an automotive license management system with permission manager and U.S. verifications"
+          "Custom development of a vehicle policy platform",
+          "Tailored e-commerce solution",
+          "Development of complete websites"
+        ]
+      }
+    },
+    {
+      "company": "CEI San José",
+      "role": {
+        "es": "Docente de Informática y Deporte",
+        "en": "Informatics & Sports Teacher"
+      },
+      "period": {
+        "start": null,
+        "end": null,
+        "display": {
+          "es": "Periodo [PENDIENTE]",
+          "en": "Period [PENDING]"
+        }
+      },
+      "current": false,
+      "highlights": {
+        "es": [
+          "Enseñanza de fundamentos tecnológicos e informática aplicada"
+        ],
+        "en": [
+          "Teaching of technology fundamentals and applied informatics"
         ]
       }
     }
@@ -144,12 +187,12 @@
     {
       "id": "license-management",
       "name": {
-        "es": "Sistema de gestión de licencias automotrices",
-        "en": "Automotive license management system"
+        "es": "Sistema de gestión de pólizas de vehículos",
+        "en": "Vehicle policy management system"
       },
       "description": {
-        "es": "Sistema con gestor de permisos y verificaciones para el mercado de EE.UU.",
-        "en": "System with permission manager and verifications for the U.S. market"
+        "es": "Sistema a medida con gestor de permisos y verificaciones para el mercado de EE.UU.",
+        "en": "Custom system with permission manager and verifications for the U.S. market"
       },
       "technologies": ["PHP", "Laravel", "MySQL"],
       "visibility": "private",
@@ -236,10 +279,21 @@
         "es": "Ingeniero en Informática",
         "en": "Computer Engineer"
       },
-      "institution": "Universidad Politecnica Territorial Agroindustrial del Estado Táchira",
+      "institution": "Universidad Politécnica Territorial Agroindustrial del Estado Táchira (UPTAIET)",
       "status": "completed",
       "period": {
-        "display": { "es": "2020 — 2025", "en": "2020 — 2025" }
+        "display": { "es": "2021 — 2025", "en": "2021 — 2025" }
+      }
+    },
+    {
+      "degree": {
+        "es": "Fundamentos de Ciberseguridad",
+        "en": "Cybersecurity Fundamentals"
+      },
+      "institution": "Cisco Networking Academy",
+      "status": "completed",
+      "period": {
+        "display": { "es": "2026", "en": "2026" }
       }
     },
     {
@@ -260,6 +314,17 @@
           "es": "Ver credencial en Credly",
           "en": "View credential on Credly"
         }
+      }
+    },
+    {
+      "degree": {
+        "es": "Introducción al Desarrollo Web",
+        "en": "Introduction to Web Development"
+      },
+      "institution": "Universidad de Alicante · Google",
+      "status": "completed",
+      "period": {
+        "display": { "es": "2022", "en": "2022" }
       }
     }
   ],
