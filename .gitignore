@@ -20,6 +20,10 @@ desktop.ini
 dist/
 node_modules/
 
+# Python
+__pycache__/
+*.pyc
+
 # CV fuente (mantener solo PDF en repo)
 assets/cv/*.docx
 *.docx
